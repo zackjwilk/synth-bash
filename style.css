@@ -1,0 +1,13 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+@font-face {
+  font-family: "JacquardaBastarda9";
+  src: url("JacquardaBastarda9-Regular.ttf") format("truetype");
+}
