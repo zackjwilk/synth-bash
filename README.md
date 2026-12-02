@@ -13,5 +13,4 @@
 ## HOPEFULLY MORE ASSETS SOON TO COME BUT NO PROMISES DUE TO EVIL FINALS AND OTHER NOT EVIL PERSONAL PROJECTS!!!
 ![Slide 7](./assets/slides/slide7.png)
 ## ^ analyze.py READS ALL ASSETS (PNG FILES) FROM THE assets/eyes, assets/hair, assets/noses, AND assets/mouths DIRECTORIES. IT THEN CREATES pixel_data.js WHICH STORES ALL OF THE COORDINATES OF BLACK PIXELS IN THE ASSET IMAGES TO BE RENDERED IN P5.JS.
-![Slide 8](./assets/slides/slide8.png)
 ![Slide 9](./assets/slides/slide9.png)
