@@ -1,6 +1,7 @@
 # synth-bash
 **HAR 271 CREATIVE PROGRAMMING FINAL PROJECT MADE WITH P5.JS**
-
+**https://editor.p5js.org/zackjwilk/full/D6FACLj-S**
+**< soooo laggy in p5.js web**
 ---
 
 ![Slide 1](./assets/slides/slide1.png)
